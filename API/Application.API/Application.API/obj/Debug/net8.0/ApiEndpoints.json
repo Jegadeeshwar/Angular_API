@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "Application.API.Controllers.EnquiriesController",
+    "Method": "CreateEnquiry",
+    "RelativePath": "api/Enquiries",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "enqReq",
+        "Type": "Application.API.Models.DTO.EnquiriesRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
